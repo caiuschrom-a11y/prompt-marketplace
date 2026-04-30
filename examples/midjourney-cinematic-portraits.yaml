@@ -1,0 +1,20 @@
+name: Cinematic Portraits Vol 1
+target_tool: midjourney
+description: |
+  50 cinematic portrait prompts producing magazine-quality results.
+  Lighting, composition, lens choice baked in. Drop-in ready for v6.
+price_usd: 24
+
+prompts:
+  - title: Rim-light hero, golden hour
+    prompt: |
+      cinematic portrait of a [subject], rim lighting, golden hour, 85mm lens, shallow depth of field, film grain, Roger Deakins style --ar 4:5 --v 6
+    notes: Replace [subject] with one or two evocative descriptors.
+
+  - title: Black & white documentary
+    prompt: |
+      black and white documentary portrait of [subject], natural light, 50mm, slight grain, Vivian Maier influence, candid moment --ar 4:5 --v 6
+
+  - title: Renaissance-style oil painting
+    prompt: |
+      portrait of [subject] in the style of Caravaggio, dramatic chiaroscuro, oil-painting texture, deep shadows, museum-quality canvas --ar 3:4 --v 6
